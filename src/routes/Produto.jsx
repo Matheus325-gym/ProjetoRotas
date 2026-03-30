@@ -2,7 +2,9 @@ import React from 'react'
 
 const Produto = () => {
   return (
-    <div>Produto</div>
+    <section>
+      <h2>pagina produto</h2>
+    </section>
   )
 }
 

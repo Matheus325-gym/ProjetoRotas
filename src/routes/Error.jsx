@@ -2,7 +2,9 @@ import React from 'react'
 
 const Error = () => {
   return (
-    <div>Error</div>
+    <section>
+        <h2>404- Pagina não encontrada</h2>
+    </section>
   )
 }
 
